@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | FitClub App</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:600,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0; 
+            padding: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+            min-height: 100vh;
+            color: #222;
+        }
+        .navbar {
+            background: rgba(255,255,255,0.96);
+            padding: 1.2rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        }
+        .navbar a {
+            color: #2563EB;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .navbar a:hover {
+            color: #14B8A6;
+        }
+        .about-section {
+            max-width: 780px;
+            background: #fff;
+            margin: 4rem auto 0 auto;
+            padding: 2.5rem 2.2rem;
+            border-radius: 2.2rem;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.07);
+        }
+        .about-title {
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: #2563EB;
+            margin-bottom: 1.2rem;
+        }
+        .about-text {
+            font-size: 1.18rem;
+            color: #444;
+            line-height: 1.7;
+            margin-bottom: 1.6rem;
+        }
+        .team-section {
+            margin-top: 2.5rem;
+        }
+        .team-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #14B8A6;
+            margin-bottom: 1rem;
+        }
+        .team-members {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .member-card {
+            background: #e0f2fe;
+            border-radius: 1.1rem;
+            padding: 1.3rem;
+            flex: 1 1 170px;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        .member-avatar {
+            width: 54px;
+            height: 54px;
+            background: #fff;
+            border-radius: 50%;
+            margin: 0 auto 0.8rem auto;
+            font-size: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #3B82F6;
+        }
+        .member-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #2563EB;
+            margin-bottom: 0.3rem;
+        }
+        .member-role {
+            color: #555;
+            font-size: 0.98rem;
+        }
+        @media (max-width: 600px) {
+            .about-section { padding: 1.2rem 0.5rem; }
+            .team-members { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div style="font-weight:700; font-size:1.5rem; letter-spacing:2px; color:#14B8A6;">
+            FitClub
+        </div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="#">Sign In</a>
+        </div>
+    </div>
+    <div class="about-section">
+        <div class="about-title">About FitClub</div>
+        <div class="about-text">
+            FitClub is dedicated to simplifying fitness club management.<br>
+            We empower gyms, trainers, and members with intuitive tools for attendance, scheduling, memberships, analytics, and more. <br><br>
+            Built by passionate fitness enthusiasts and tech experts, our mission is to transform the way fitness businesses operate and grow in the digital era.
+        </div>
+        <div class="about-text">
+            <b>Why Choose FitClub?</b><br>
+            - Easy-to-use dashboards for staff and clients<br>
+            - Secure and reliable cloud platform<br>
+            - Constantly evolving with feedback from fitness professionals
+        </div>
+        <div class="team-section">
+            <div class="team-title">Meet Our Team</div>
+            <div class="team-members">
+                <div class="member-card">
+                    <div class="member-avatar">👩‍💻</div>
+                    <div class="member-name">Priya Sharma</div>
+                    <div class="member-role">Founder & Product Lead</div>
+                </div>
+                <div class="member-card">
+                    <div class="member-avatar">👨‍💼</div>
+                    <div class="member-name">Ravi Mehta</div>
+                    <div class="member-role">Operations Manager</div>
+                </div>
+                <div class="member-card">
+                    <div class="member-avatar">👩‍🔬</div>
+                    <div class="member-name">Aditi Patel</div>
+                    <div class="member-role">Lead Engineer</div>
+                </div>
+                <div class="member-card">
+                    <div class="member-avatar">👨‍🎨</div>
+                    <div class="member-name">Manish Gupta</div>
+                    <div class="member-role">UI/UX Designer</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
